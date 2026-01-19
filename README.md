@@ -86,3 +86,7 @@ Atualmente estou a desenvolver competências em áreas como programação, bases
 </p>
 
 <br clear="left"/>
+
+## 📊 Estatísticas
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagopachecopt&layout=compact&theme=tokyonight)
